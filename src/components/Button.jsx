@@ -1,5 +1,5 @@
-let Button = ({ text }) => {
-  return <button>{text}</button>;
+let Button = ({ text, onClick }) => {
+  return <button onClick={onClick}>{text}</button>;
 };
 
 export default Button;

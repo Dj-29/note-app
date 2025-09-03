@@ -6,6 +6,8 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  padding: 2rem;
+  box-sizing: border-box;
 }
 
 .controls {
@@ -13,4 +15,34 @@
   width: 100%;
   justify-content: center;
   gap: 20px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  gap: 20px;
+  width: 100%;
+  margin-top: 5rem;
+}
+
+.card {
+  background-color: aliceblue;
+  text-align: center;
+  min-height: 40rem;
+}
+
+.items {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 1rem;
+}
+
+.item {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: aquamarine;
+  padding: 0.5rem;
 }
